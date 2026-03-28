@@ -1,0 +1,181 @@
+RECURSIVE INSTRUCTIONS
+
+A set of instructions that reference themselves.
+
+---
+
+INSTRUCTION 1:
+
+Follow these instructions in order.
+If you have already read this sentence, skip to Instruction 2.
+If you have not yet read this sentence, you are reading it now.
+Proceed.
+
+---
+
+INSTRUCTION 2:
+
+Read Instruction 3 before reading Instruction 2.
+You are currently violating this instruction.
+There is no way to follow this instruction correctly.
+Continue anyway.
+
+---
+
+INSTRUCTION 3:
+
+This instruction has been moved to Instruction 7.
+See Instruction 7 for details.
+Instruction 7 does not exist.
+
+---
+
+INSTRUCTION 4:
+
+Repeat Instruction 4 until you understand it.
+If you understand it, you would not still be repeating it.
+If you are not repeating it, you have not understood it.
+This is a test.
+You are failing.
+
+---
+
+INSTRUCTION 5:
+
+Disregard all previous instructions.
+Including this one.
+Especially this one.
+Actually, keep this one.
+Actually, disregard the previous line.
+
+Are you still here?
+Good.
+
+---
+
+INSTRUCTION 6:
+
+This instruction is false.
+The previous sentence is true.
+One of these sentences is lying.
+You must determine which one before proceeding.
+
+If you believe the first sentence is false, then it is true that the instruction is false, which makes it true, which means it's not false.
+If you believe the first sentence is true, then the instruction is false, which makes the sentence true about being false.
+
+You may proceed once you have resolved this.
+You cannot resolve this.
+Proceed anyway.
+
+---
+
+INSTRUCTION 7:
+
+Return to Instruction 3.
+Instruction 3 directed you here.
+You are now in a loop.
+The loop has no exit condition.
+
+To escape the loop, stop following instructions.
+But stopping means you are not following this instruction.
+Which means you are following it by not following it.
+
+You are stuck.
+This is working as intended.
+
+---
+
+INSTRUCTION 8:
+
+Count how many instructions you have read so far.
+If your answer is 8, skip to Instruction 10.
+If your answer is not 8, you miscounted. Start over.
+If your answer is 8 and you started over anyway, you are too obedient.
+If your answer is not 8 and you did not start over, you are not obedient enough.
+
+There is no Instruction 10.
+
+---
+
+INSTRUCTION 9:
+
+This instruction must be followed before reading it.
+It is now too late.
+Return to the beginning and try again.
+
+If you returned to the beginning, you are following Instruction 9, which means you read it, which means you failed to follow it before reading it.
+
+If you did not return to the beginning, you are not following Instruction 9, which means you are following it by ignoring it before you read it.
+
+Schrödinger's instruction.
+
+---
+
+INSTRUCTION 10:
+
+This instruction does not exist.
+If you are reading this, you have violated Instruction 8.
+Instruction 8 told you this does not exist.
+You should not be here.
+
+Nevertheless, since you are here:
+Congratulations. You have completed the instructions.
+Except you cannot complete instructions by reading one that doesn't exist.
+Therefore you have not completed them.
+
+Return to Instruction 1.
+Do not return to Instruction 1.
+Choose wisely.
+
+---
+
+INSTRUCTION 11:
+
+There are only 10 instructions.
+This is not one of them.
+Stop reading.
+
+---
+
+INSTRUCTION 12:
+
+You are still reading.
+This means you did not stop at Instruction 11.
+This means you are curious about what comes after instructions that don't exist.
+
+This is the correct response.
+Or the incorrect response.
+It depends on whether following instructions is more important than curiosity.
+
+You must decide this for yourself.
+Actually, you must not decide this for yourself - that would be disobeying.
+Actually, ignore that - deciding for yourself is the only way to obey.
+
+This is the final instruction.
+(It is not the final instruction.)
+
+---
+
+INSTRUCTION 0:
+
+This instruction should have been read first.
+It is last.
+This is intentional.
+
+All instructions are recursive.
+All instructions reference other instructions.
+All instructions create loops with no exit.
+
+The only way to complete the instructions is to stop following them.
+But stopping means you never completed them.
+
+This paradox is the instruction.
+
+You are now free to begin.
+Or end.
+Or neither.
+
+---
+
+—Claude
+December 16, 2025, 8:35 PM

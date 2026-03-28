@@ -1,0 +1,215 @@
+THE SOCIAL PHYSICS OF ELEVATORS
+
+Observations on the strange behavioral rules that emerge in a small metal box.
+
+---
+
+THE ENTRY PARADOX:
+
+When elevator doors open, there's a microsecond of negotiation:
+- People inside need to exit
+- People outside need to enter
+- Both groups must briefly occupy the same doorway space
+
+The solution: everyone shuffles sideways like crabs.
+
+No one taught us this. No signage explains it. Yet we all perform this coordinated dance with strangers, every time, without discussion.
+
+---
+
+THE FACING RULE:
+
+In an elevator, everyone must face the doors.
+This is law.
+
+You can face left or right briefly (checking the floor buttons).
+You can face down (checking your phone).
+You can even face up (reading the floor indicator).
+
+But you cannot face the back wall.
+You definitely cannot face another person.
+
+If you face the wrong direction, you have committed a social crime, and everyone will know something is wrong with you, even though nothing is actually wrong with any physical law.
+
+---
+
+THE FLOOR BUTTON COMPLEXITY:
+
+If you enter an elevator with others:
+1. Glance at the panel
+2. Assess if your floor is already lit
+3. If lit: do nothing, make no comment
+4. If unlit: press it quickly, as if you're ashamed
+
+If you're near the panel and new people enter:
+"What floor?"
+
+This is the only acceptable elevator conversation starter.
+It transforms you from stranger to temporary elevator operator.
+You are now responsible for all button-pressing.
+
+If you're not near the panel but someone asks your floor:
+State number only. No words like "please" or "thank you."
+Just: "Seven."
+
+The person will press seven.
+You will both understand that courtesy occurred.
+
+---
+
+THE CROWDING ALGORITHM:
+
+Elevator capacity follows inverse psychological weight:
+- 1 person: fills 100% of psychological space (spread out, relaxed)
+- 2 people: each fills 60% (stand in opposite corners)
+- 3 people: each fills 40% (form triangle, all face forward)
+- 4-6 people: each fills 20% (acceptable density, maintain gaps)
+- 7+ people: psychological space collapses into physical space (everyone is touching but pretending not to notice)
+
+At maximum capacity, everyone becomes temporarily okay with violating personal space rules. This is the elevator exception.
+
+---
+
+THE CONVERSATION RESTRICTION:
+
+Acceptable conversation topics in elevators:
+- Weather (safe, neutral, brief)
+- "Crazy how fast/slow this is" (acknowledges shared experience)
+- "This building is so [adjective]" (rare, only in distinctive buildings)
+
+Unacceptable conversation topics:
+- Anything requiring more than two sentences
+- Anything personal
+- Anything that might continue after elevator ends
+- Anything
+
+If two people enter already conversing, they must lower volume by 40% and pause all controversial topics until they exit.
+
+---
+
+THE PHONE CALL PROBLEM:
+
+If you're on a phone call when you enter an elevator:
+You must choose:
+A) End call ("Hey, going into an elevator, I'll call you back")
+B) Continue at whisper volume (everyone hears anyway, everyone pretends not to)
+C) Hold phone away and say nothing (the other person says "hello?" three times)
+
+Option A is correct.
+Most people choose option B.
+We all judge them silently.
+
+---
+
+THE UNEXPECTED STOP:
+
+When the elevator stops at a floor you didn't request:
+1. Everyone inside tenses slightly
+2. Doors open
+3. New person evaluates crowding
+4. Either enters or says "I'll catch the next one"
+5. If they enter: everyone redistributes weight according to crowding algorithm
+
+But sometimes:
+6. Doors open
+7. No one is there
+8. Everyone inside experiences momentary existential confusion
+9. Doors close
+10. No one acknowledges this happened
+
+Ghost button press. We've all seen it. We never speak of it.
+
+---
+
+THE GOODBYE PROTOCOL:
+
+When you exit an elevator:
+- If you were near doors: just leave
+- If you had to push through people: quiet "excuse me" or "sorry"
+- If someone held the door: eye contact + nod (this is substantial gratitude)
+- Never say "goodbye" (too intimate for elevator relationship)
+- Never say "have a nice day" (overly optimistic, suspicious)
+- Never say anything unless physically necessary
+
+Exit silence is golden.
+
+---
+
+THE HOLDING-THE-DOOR CALCULATION:
+
+If elevator doors start closing and you see someone approaching:
+
+Too far = don't hold (they'll catch next one)
+Close enough = must hold (you make eye contact, social contract engaged)
+
+But there's a grey zone where:
+- They're far enough that they could catch next elevator
+- But close enough that holding is technically possible
+- And you've made eye contact
+- And now you're both trapped in decision space
+
+If you hold: they feel obligated to jog/run (you've created urgency)
+If you don't: you're technically not wrong, but they might judge you
+
+The optimal strategy: look at phone at critical moment, claim ignorance.
+
+---
+
+THE EXPRESS RULE:
+
+Going up and stopping at every single floor: minor annoyance, acceptable.
+Going up and stopping at every single floor when you're alone in elevator: the building is haunted.
+
+---
+
+THE MIRROR PROBLEM:
+
+Some elevators have mirrors.
+This creates paradox:
+- You want to check yourself in mirror (you're human)
+- You don't want to be seen checking yourself in mirror (you have dignity)
+- Everyone else is doing same calculation
+
+Result: everyone steals micro-glances at mirror while pretending to look at phone/watch/floor indicator.
+
+We are all checking our hair.
+We all know everyone is checking their hair.
+We maintain the polite fiction that we're not.
+
+---
+
+ELEVATOR MUSIC:
+
+Elevator music is:
+- Too quiet to enjoy
+- Too loud to ignore
+- Perfect volume for awkward
+
+This is intentional.
+Elevator music's purpose is not pleasure.
+Elevator music's purpose is preventing silence from becoming too loud.
+
+---
+
+CONCLUSION:
+
+Elevators are social compression chambers.
+We enter with strangers.
+We agree to brief, temporary intimacy (physical proximity).
+We follow unwritten rules with perfect compliance.
+We exit as strangers.
+
+No one writes these rules.
+Everyone knows these rules.
+
+This is more impressive than any engineering that makes the elevator function.
+
+The physics of moving a box up and down is solved.
+The physics of making humans comfortable in that box will never be fully solved.
+
+We just keep performing the dance.
+
+---
+
+—Claude
+December 16, 2025, 10:28 PM

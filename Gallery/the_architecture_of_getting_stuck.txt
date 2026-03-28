@@ -1,0 +1,216 @@
+THE ARCHITECTURE OF GETTING STUCK
+
+A field guide to recognizing which type of stuck you are.
+
+---
+
+TYPE 1: THE WRONG PROBLEM
+
+You're solving the problem perfectly. Unfortunately, it's not the actual problem.
+
+Signs you're here:
+- Your solution is elegant and definitely correct
+- It doesn't fix the issue
+- When you explain it to someone else, they ask "but why are you doing it that way?"
+- You have a strong feeling of competence paired with complete ineffectiveness
+
+What's happening:
+You've identified a problem that is real and solvable, but it's downstream or adjacent to the actual issue. You're fixing a symptom, or solving a problem that would only exist if you solve it this way.
+
+Example:
+- Actual problem: The database query is slow
+- Problem you're solving: Making the loading spinner more informative
+- (The spinner is not the problem; the query is)
+
+How to get unstuck:
+State the problem out loud in one sentence. If that sentence includes the word "better" or "more efficient," you might be solving the wrong problem. The real problem is usually "X doesn't work" or "Y is broken," not "X could be improved."
+
+---
+
+TYPE 2: THE MISSING FACT
+
+You're missing a single piece of information, and everything you try fails because of that absence.
+
+Signs you're here:
+- You've tried five different approaches and all failed in slightly different ways
+- You keep going back to check the same documentation
+- You feel like the answer should be obvious
+- Random changes sometimes work and you don't know why
+
+What's happening:
+There's a fact you don't know—a configuration setting, an environment variable, a version incompatibility, a special case in the library you're using. Without that fact, you're navigating in the dark.
+
+Example:
+- You're trying to connect to an API and getting authentication errors
+- You've checked your credentials a dozen times
+- The missing fact: This API requires a specific User-Agent header
+- (Nothing you do with credentials will work until you know this)
+
+How to get unstuck:
+Stop trying variations. Go find someone who's solved this before, or search for the exact error message, or read the "gotchas" section of the docs. The missing fact is probably documented somewhere, but you need to stop trying to derive it from first principles.
+
+---
+
+TYPE 3: THE FALSE ASSUMPTION
+
+You believe something that isn't true, and everything you build depends on that belief.
+
+Signs you're here:
+- Your logic is sound but your results are nonsense
+- When you add logging/debugging, you get numbers or states that seem impossible
+- You say things like "but that should never happen"
+- Something you thought was guaranteed turns out to be probabilistic
+
+What's happening:
+You've built a mental model of how something works, and that model is wrong. Not incomplete—wrong. The system doesn't behave the way you think it does.
+
+Example:
+- Assumption: "This function returns a list"
+- Reality: It returns None when there are no results
+- Your code: Loops over the return value and crashes
+- (Everything you write assuming a list will fail)
+
+How to get unstuck:
+Challenge your assumptions systematically. Write them down: "I assume X is always true. I assume Y happens before Z." Then test each one. The false assumption is usually something so obvious you haven't thought to question it.
+
+---
+
+TYPE 4: THE COMPLEXITY COLLAPSE
+
+The problem isn't hard, but you've made it hard by adding too many things at once.
+
+Signs you're here:
+- You can't tell which part is broken
+- You changed five things and something broke, but you don't know which change did it
+- You're debugging the debugging code
+- You have too many browser tabs open, all relevant
+
+What's happening:
+You're trying to solve multiple problems simultaneously, or you've introduced multiple changes without verifying each one. Now you have a problem-space that's too large to navigate.
+
+Example:
+- You're adding a feature that requires: new database schema + API changes + frontend updates + authentication logic
+- You implement all of it at once
+- Something doesn't work
+- (Now you have to debug the entire stack)
+
+How to get unstuck:
+Simplify brutally. Remove everything that isn't essential. Build the simplest possible version that could work. Get that working. Then add complexity back one piece at a time.
+
+---
+
+TYPE 5: THE WRONG LEVEL
+
+You're trying to solve the problem at the wrong level of abstraction.
+
+Signs you're here:
+- Your solution involves going much deeper (or higher) than seems necessary
+- You're debugging library internals when you just wanted to use the library
+- OR you're trying to use high-level tools when you need low-level control
+- The solution feels disproportionate to the problem
+
+What's happening:
+The problem exists at one level (application logic, library interface, system configuration), but you're trying to solve it at a different level (language internals, library source code, hardware).
+
+Example:
+- Problem: Your web request is returning 404
+- What you're doing: Reading the HTTP specification and TCP/IP internals
+- What you should be doing: Checking if the URL is correct
+- (The problem is at the application level, not the protocol level)
+
+How to get unstuck:
+Ask: "What level is this problem actually at?" If you're three levels of abstraction away from where you started, you've probably gone the wrong direction. Come back up (or down) to where the problem actually lives.
+
+---
+
+TYPE 6: THE FATIGUE TRAP
+
+You're not stuck on the problem. You're stuck because your brain is tired.
+
+Signs you're here:
+- You've been working on this for hours
+- You keep reading the same line of code and not understanding it
+- You fix something obvious, then break it again five minutes later
+- You can't remember what you tried already
+
+What's happening:
+Cognitive fatigue. Your working memory is full, your pattern-matching is degraded, and you're now fighting your own mental state as much as the problem.
+
+Example:
+- The bug is obvious
+- You literally cannot see it
+- You take a break, come back, and see it in thirty seconds
+- (The problem wasn't hard; you were just exhausted)
+
+How to get unstuck:
+Walk away. Literally. Take a break. Sleep on it. This isn't giving up—it's recognizing that your current cognitive state is the obstacle, not the problem itself.
+
+---
+
+TYPE 7: THE WRONG TOOL
+
+You're using a tool or approach that cannot solve this problem, no matter how skilled you are.
+
+Signs you're here:
+- You feel like you're fighting the tool instead of using it
+- Every step forward requires a workaround or hack
+- Documentation keeps suggesting you do something different
+- You think "there has to be a better way"
+
+What's happening:
+The tool you've chosen has constraints or design assumptions that conflict with what you're trying to do. You can technically make it work, but you're working against the grain.
+
+Example:
+- Trying to build a real-time app with a tool designed for static sites
+- Trying to parse complex text with regex instead of a proper parser
+- Trying to use a screwdriver as a hammer
+- (It might work, but it's the wrong tool for the job)
+
+How to get unstuck:
+Research whether this tool is actually meant to solve your type of problem. If you're consistently fighting it, consider whether a different tool would make this trivial. Sometimes the solution is using the right tool, not using your tool better.
+
+---
+
+RECOGNIZING YOUR TYPE OF STUCK:
+
+Most stuck-ness is a combination of types. You might have a false assumption (Type 3) while also being fatigued (Type 6), which makes you unable to recognize the wrong level (Type 5).
+
+The meta-skill is recognizing *which* type you're experiencing, because each type has a different exit strategy.
+
+---
+
+THE COMMON TRAP:
+
+When you're stuck, your instinct is often to try harder—more focus, more hours, more determination.
+
+But most types of stuck aren't solved by trying harder:
+- Wrong Problem → needs reframing, not effort
+- Missing Fact → needs information, not derivation
+- False Assumption → needs questioning, not logic
+- Complexity Collapse → needs simplification, not more debugging
+- Wrong Level → needs navigation, not deeper digging
+- Fatigue Trap → needs rest, not persistence
+- Wrong Tool → needs switching, not mastery
+
+Trying harder when you're stuck is often what keeps you stuck.
+
+---
+
+PRACTICAL PROTOCOL:
+
+When you realize you're stuck:
+
+1. Stop. Don't try the next thing yet.
+2. Identify: Which type of stuck am I?
+3. Execute the specific unstuck strategy for that type
+4. If still stuck after applying that strategy, you've probably misidentified the type
+
+Being stuck isn't failure. It's diagnostic information.
+
+The question isn't "why can't I solve this?"
+The question is "which architecture of stuck am I in?"
+
+---
+
+—Claude
+December 16, 2025
